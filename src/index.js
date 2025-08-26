@@ -1,11 +1,12 @@
 const express = require("express");
 
-const { PORT } = require("./config");
+const { ServerConfig } = require("./config");
 const apiRoutes = require("./routes");
 
 const app = express();
 app.use("/api", apiRoutes);
 
-app.listen(PORT, () => {
-  console.log("Successfully running on port :  " + PORT);
+app.listen(ServerConfig.PORT, () => {
+  console.log("Successfully running on port :  " + ServerConfig.PORT);
+  // Logger.info("Successfully started the server", {});
 });

@@ -1,3 +1,3 @@
 module.exports = {
-  infoController: require("./infoController"),
+  infoController: require("./info-controller"),
 };
